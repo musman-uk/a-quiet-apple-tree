@@ -33,11 +33,10 @@ The following process is in conjunction with the games developement:
 
 ## Status
 
-Version `1.0.0` – Published
+Version: `1.0.0` – Published  
+
+Release Date: 20<sup>th</sup> May 2026
 
 ---
 
 <sub>© Mohammed Usman</sub>
-
-
-
