@@ -79,20 +79,20 @@
 
 ## 5. Roadmap
 
-### v0.1.0 — Prototype
+### v0.1.0 – Prototype
 - Implement stable leaf and apple fall systems  
 - Add basic ambient audio  
 - Introduce subtle visual shifts over time  
 - Validate interaction model (presence‑based)  
 - Prepare first exportable build  
 
-### v0.2.0 — Atmosphere Pass
+### v0.2.0 – Atmosphere Pass
 - Refine motion curves and timing  
 - Add minimal ambient details (e.g., small creatures, wind cues)  
 - Improve visual consistency and palette  
 - Begin exploring optional interactions  
 
-### v1.0.0 — First Release
+### v1.0.0 – First Release
 - Finalise core mechanic and tone  
 - Add small optional features (basket, reflections, seasonal shifts)  
 - Ensure stable performance and deterministic behaviour  
